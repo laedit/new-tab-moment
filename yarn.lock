@@ -30,10 +30,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:8.1.3":
-  version: 8.1.3
-  resolution: "@babel/runtime@npm:8.1.3"
-  checksum: 10c0/ce3b8102b30b6bd6ff5eac77ab1fbae5e93ac364fb92df168791734814b5a3845edf2a1b2684d965efa56d6370845604d1f0b8da8ed41865b2e5c53259a2e4e1
+"@babel/runtime@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/runtime@npm:8.1.5"
+  checksum: 10c0/103d54f09541293cf5ab83e430effd53bea6fcd50fe8272d4dc8e7face57c30a4f432cdb94e0068b2b8fc6332c0e80518e4f35fc8688b750356daaec038a64ab
   languageName: node
   linkType: hard
 
@@ -51,9 +51,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@devicefarmer/adbkit@npm:4.2.0":
-  version: 4.2.0
-  resolution: "@devicefarmer/adbkit@npm:4.2.0"
+"@devicefarmer/adbkit@npm:4.2.1":
+  version: 4.2.1
+  resolution: "@devicefarmer/adbkit@npm:4.2.1"
   dependencies:
     "@devicefarmer/adbkit-logcat": "npm:^3.0.0"
     "@devicefarmer/adbkit-monkey": "npm:^2.0.0"
@@ -64,7 +64,7 @@ __metadata:
     split: "npm:~1.0.1"
   bin:
     adbkit: bin/adbkit
-  checksum: 10c0/48099c74d9f0239bcfbbd137dc9b413afc9b92e78ad601f4c9a88eda82bb16fe8848476b71f4c6741a6f310b26b09da622d27f004ebcdb5af453924451ee349a
+  checksum: 10c0/169d3e18a339d5d3808c4db3c8785f95572bcf8bddb2ca61928db2f1fd707dfe845c23004f54e2833648741373c5b6efbdd6341e837080682cd34848cdbdeba9
   languageName: node
   linkType: hard
 
@@ -220,10 +220,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mdn/browser-compat-data@npm:8.1.8":
-  version: 8.1.8
-  resolution: "@mdn/browser-compat-data@npm:8.1.8"
-  checksum: 10c0/de989bf84aed905d312a3e892cd1b185a55622345c92ccaf655332c0f26d8654a6327a4ec738d507c8140f80674feba39a4b7d1dc236dc80cce668bbb5eaa88f
+"@mdn/browser-compat-data@npm:8.1.10":
+  version: 8.1.10
+  resolution: "@mdn/browser-compat-data@npm:8.1.10"
+  checksum: 10c0/35dd04059858ba25b50c9593e6ee92d935dbf6d0b5eafb2bcc6cade13fe446e23aa89a5ce13013c90c8c40a8834294fca5911558397e8a91641ea5dedf12e2fa
   languageName: node
   linkType: hard
 
@@ -332,15 +332,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"addons-linter@npm:10.16.0":
-  version: 10.16.0
-  resolution: "addons-linter@npm:10.16.0"
+"addons-linter@npm:10.17.0":
+  version: 10.17.0
+  resolution: "addons-linter@npm:10.17.0"
   dependencies:
     "@fluent/syntax": "npm:0.19.0"
     "@fregante/relaxed-json": "npm:2.0.0"
-    "@mdn/browser-compat-data": "npm:8.1.8"
+    "@mdn/browser-compat-data": "npm:8.1.10"
     addons-moz-compare: "npm:1.4.0"
-    addons-scanner-utils: "npm:16.1.0"
+    addons-scanner-utils: "npm:17.1.0"
     ajv: "npm:8.20.0"
     cheerio: "npm:1.2.0"
     columnify: "npm:1.6.0"
@@ -352,7 +352,7 @@ __metadata:
     eslint-visitor-keys: "npm:5.0.1"
     espree: "npm:11.2.0"
     esprima: "npm:4.0.1"
-    fast-json-patch: "npm:3.1.1"
+    fast-json-patch: "npm:3.1.2"
     image-size: "npm:2.1.0"
     json-merge-patch: "npm:1.0.2"
     pino: "npm:10.4.0"
@@ -363,7 +363,7 @@ __metadata:
     yauzl: "npm:3.4.0"
   bin:
     addons-linter: bin/addons-linter
-  checksum: 10c0/35d8b9a1ef0827d0b328695f1796ff14698b7b1b97b31f4707636e1f6ad65aa7d30c0b3f8f9c9b6e0d1984633a1b63408c6fc2ac79fc69a43a5bca410dff8a78
+  checksum: 10c0/e0670a5cc597722059a983813c531c8fc5f6c3d399b8daf2448d705b51a6924831d9ac14a979724f0705286e6d98e7d33f9d5eb30cfbeb3e9ea264af268a9173
   languageName: node
   linkType: hard
 
@@ -374,9 +374,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"addons-scanner-utils@npm:16.1.0":
-  version: 16.1.0
-  resolution: "addons-scanner-utils@npm:16.1.0"
+"addons-scanner-utils@npm:17.1.0":
+  version: 17.1.0
+  resolution: "addons-scanner-utils@npm:17.1.0"
   dependencies:
     common-tags: "npm:1.8.2"
     first-chunk-stream: "npm:3.0.0"
@@ -386,13 +386,16 @@ __metadata:
     yauzl: "npm:3.4.0"
   peerDependencies:
     express: 5.3.0
+    pino: 10.4.0
     safe-compare: 1.1.4
   peerDependenciesMeta:
     express:
       optional: true
+    pino:
+      optional: true
     safe-compare:
       optional: true
-  checksum: 10c0/d4ddcf47b61985bc8d5a83f287a4adcf05674235f7325d231bc09dd3a4a537789dcf0db60ce6e5abf06358927c14aad4e4a35b7843d55c53dc4c50ea3bda59af
+  checksum: 10c0/0c331fb56b208b5a4795d8aaf0302876b600d842a0c2f21c3dc737f8072708675a5fed8077d4220cf423ad5cf7ad5b83d6e8c9e5bb282856a3efae421e2993a1
   languageName: node
   linkType: hard
 
@@ -1696,10 +1699,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-json-patch@npm:3.1.1":
-  version: 3.1.1
-  resolution: "fast-json-patch@npm:3.1.1"
-  checksum: 10c0/8a0438b4818bb53153275fe5b38033610e8c9d9eb11869e6a7dc05eb92fa70f3caa57015e344eb3ae1e71c7a75ad4cc6bc2dc9e0ff281d6ed8ecd44505210ca8
+"fast-json-patch@npm:3.1.2":
+  version: 3.1.2
+  resolution: "fast-json-patch@npm:3.1.2"
+  checksum: 10c0/502afeb726d7e5993b725641691a1929acac4177cfcba32571801d8ac7f6a8062564e6a7153f8726261a3b4c7bc3ef951652a7ec54d6299224c65e661e100b77
   languageName: node
   linkType: hard
 
@@ -2563,10 +2566,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jose@npm:6.2.18":
-  version: 6.2.18
-  resolution: "jose@npm:6.2.18"
-  checksum: 10c0/95144c43dfa0c8206f13f8133ed74ba9106785df81c864d6399af06616ad8fdbdc18937109aac099f560f6159aaf2fe2fca3984a6629c899af396a1e9986008d
+"jose@npm:6.2.19":
+  version: 6.2.19
+  resolution: "jose@npm:6.2.19"
+  checksum: 10c0/7ec2af9b20395ab6a8ab0ebfd0d0bbea3c9032f944f4a4bab75892eb9b3ba3425bd0e14a92d21f9cbfc724891b368426bda97565447f806c07baf6448ad0c99c
   languageName: node
   linkType: hard
 
@@ -3081,7 +3084,7 @@ __metadata:
     concurrently: "npm:10.1.0"
     cpx: "npm:1.5.0"
     typescript: "npm:5.9.3"
-    web-ext: "npm:10.9.0"
+    web-ext: "npm:10.10.0"
     web-ext-types: "npm:3.2.1"
   languageName: unknown
   linkType: soft
@@ -4442,13 +4445,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"web-ext@npm:10.9.0":
-  version: 10.9.0
-  resolution: "web-ext@npm:10.9.0"
+"web-ext@npm:10.10.0":
+  version: 10.10.0
+  resolution: "web-ext@npm:10.10.0"
   dependencies:
-    "@babel/runtime": "npm:8.1.3"
-    "@devicefarmer/adbkit": "npm:4.2.0"
-    addons-linter: "npm:10.16.0"
+    "@babel/runtime": "npm:8.1.5"
+    "@devicefarmer/adbkit": "npm:4.2.1"
+    addons-linter: "npm:10.17.0"
     camelcase: "npm:10.0.0"
     chrome-launcher: "npm:1.2.3"
     debounce: "npm:4.0.0"
@@ -4457,7 +4460,7 @@ __metadata:
     firefox-profile: "npm:4.7.1"
     fx-runner: "npm:1.7.0"
     https-proxy-agent: "npm:^9.1.0"
-    jose: "npm:6.2.18"
+    jose: "npm:6.2.19"
     jszip: "npm:3.10.2"
     multimatch: "npm:8.0.0"
     open: "npm:11.0.4"
@@ -4474,7 +4477,7 @@ __metadata:
     zip-dir: "npm:2.0.0"
   bin:
     web-ext: bin/web-ext.js
-  checksum: 10c0/736e943af43ba833b75c6b13021a79e10d5ca928690f1c2679dc06c7261ea69816d718937b24488daac692ffceb716bdad0704828c3383cd0b322a17ab01b3b8
+  checksum: 10c0/57098a03245d4d1594bf3cb7f40b88037040f1f00b12d9dff5c2f90ed51da75db65300f0c4246fe0e80ec631849660d514bc414d5f8fa288392985677e78e966
   languageName: node
   linkType: hard
 
